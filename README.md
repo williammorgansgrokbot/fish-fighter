@@ -16,7 +16,7 @@ Gamepad (Bluetooth/USB, standard layout: Xbox, PlayStation, 8BitDo) or keyboard.
 | Light punch (Fin) | X | A | U |
 | Heavy punch (Fin+) | Y | S | O |
 | Light kick (Tail) | A | Z | M |
-| Heavy kick (Tail+) | B | , | , |
+| Heavy kick (Tail+) | B | X | , |
 | Special | LB / LT | D / Space | P |
 | Super (when meter is full) | RB / RT | C / V | . |
 | Pause | Start | Enter / Esc | — |
